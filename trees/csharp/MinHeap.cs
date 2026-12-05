@@ -2,7 +2,7 @@ using System.Runtime.InteropServices;
 
 public class MinHeap
 {
-    readonly int[] array; 
+    readonly int[] array;
     public int[] Heap { get => array[..size]; }
 
     public MinHeap(int cap = 100)

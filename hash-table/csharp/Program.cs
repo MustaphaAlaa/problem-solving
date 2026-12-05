@@ -1,32 +1,7 @@
-﻿// HashSet<string> set = new();
+﻿ 
+TopFrequentElements tf = new();
 
-// for (var i = 0; i < 20_001_000; i++)
-// {
-//     var str = Guid.NewGuid().ToString();
+var arr = tf.TopKFrequent([1, 1, 1, 2, 2, 3], 2);
 
-//     set.Add(str);
-// }
 
-// System.Console.WriteLine(set.Count);
-// System.Console.WriteLine($"Wasted Guid that share the begging are {20_001_000 - set.Count}");
-
-var str = Guid.NewGuid().ToString();
-System.Console.WriteLine(str);
-
-str = Guid.NewGuid().ToString();
-System.Console.WriteLine(str);
-
-str = Guid.NewGuid().ToString();
-System.Console.WriteLine(str);
-
-str = Guid.NewGuid().ToString();
-System.Console.WriteLine(str);
-
-str = Guid.NewGuid().ToString();
-System.Console.WriteLine(str);
-
-str = Guid.NewGuid().ToString();
-System.Console.WriteLine(str);
-
-str = Guid.NewGuid().ToString();
-System.Console.WriteLine(str);
+System.Console.WriteLine(string.Join(", ", arr));
