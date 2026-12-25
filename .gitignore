@@ -6,3 +6,15 @@ dotnet-runs/
 
 .DS_Store
 .vscode
+
+
+# Build outputs
+build/
+cpp/build/
+bin/
+out/
+*.o
+*.obj
+*.out
+*.exe
+*.dSYM/
